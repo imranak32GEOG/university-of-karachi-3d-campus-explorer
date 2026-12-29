@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>University of Karachi — 3D Campus Explorer</title>
+  <meta name="description" content="Explore the University of Karachi campus with an interactive 3D map, searchable places and directions.">
+  <link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="crest">KU</div><div><div class="eyebrow">CAMPUS EXPLORER</div><h1>University of Karachi</h1><p>Karachi, Pakistan</p></div></div>
+      <div class="search-wrap"><label for="search">FIND A PLACE</label><div class="search-line"><span>⌕</span><input id="search" type="search" placeholder="Search departments, library…" autocomplete="off"><button id="clearSearch" title="Clear">×</button></div><div id="suggestions" class="suggestions hidden"></div></div>
+      <div class="section-head"><h2>Explore campus</h2><span id="placeCount">— places</span></div>
+      <div id="filters" class="filters"></div>
+      <div id="placeList" class="place-list"></div>
+      <div class="sidebar-footer"><span class="live-dot"></span> 3D map view <span class="footer-note">· Open map data</span></div>
+    </aside>
+    <section class="map-panel">
+      <div id="map"></div>
+      <div class="top-controls"><div class="map-title"><span class="eyebrow">UNIVERSITY ROAD · KARACHI</span><strong>Explore the campus in 3D</strong></div><div class="control-group"><button id="view3d" class="control active">3D view</button><button id="view2d" class="control">2D view</button><button id="homeView" class="icon-control" title="Reset view">⌂</button></div></div>
+      <div class="map-tools"><button id="flyOver" class="tool active">✦ Fly over</button><button id="showLabels" class="tool active">Names</button><button id="locateMe" class="tool">◎ My location</button></div>
+      <div id="placeCard" class="place-card hidden"><button id="closeCard" class="card-close">×</button><div class="eyebrow" id="cardCategory">CAMPUS PLACE</div><h3 id="cardTitle">Place name</h3><p id="cardDescription"></p><div class="card-actions"><button id="cardFly" class="primary">Fly to place</button><button id="cardDirections" class="secondary">Directions</button></div></div>
+      <div class="map-attribution">Map data © OpenStreetMap contributors · 3D building data where available</div>
+      <div id="toast" class="toast hidden"></div>
+    </section>
+  </main>
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <script src="assets/js/places.js"></script><script src="assets/js/map.js"></script><script src="assets/js/search.js"></script>
+</body></html>
