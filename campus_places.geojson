@@ -1,0 +1,11 @@
+{
+  "type": "FeatureCollection",
+  "name": "University_of_Karachi_Campus_Places",
+  "metadata": {
+    "status": "starter_template",
+    "note": "No unverified point coordinates are supplied. The application geocodes named places on selection using OpenStreetMap Nominatim. Add field-verified coordinates here for authoritative campus mapping.",
+    "campus_center_lon_lat": [67.11874131452505, 24.94002794820711],
+    "coordinate_order": "longitude, latitude"
+  },
+  "features": []
+}

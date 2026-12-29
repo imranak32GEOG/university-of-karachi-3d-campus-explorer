@@ -1,0 +1,30 @@
+/* Campus directory starter. Search results are geocoded against OpenStreetMap when selected.
+   Review locations and add verified coordinates in campus_places.geojson for production use. */
+const CAMPUS_PLACES = [
+ {name:'Department of Geography',category:'Academic',icon:'⌖',query:'Department of Geography, University of Karachi, Karachi, Pakistan',description:'Teaching and research in geography, GIS, remote sensing and spatial analysis.'},
+ {name:'Department of Computer Science',category:'Academic',icon:'⌘',query:'Department of Computer Science, University of Karachi, Karachi, Pakistan'},
+ {name:'Department of General History',category:'Academic',icon:'▤',query:'Department of General History, University of Karachi, Karachi, Pakistan'},
+ {name:'Department of Economics',category:'Academic',icon:'▥',query:'Department of Economics, University of Karachi, Karachi, Pakistan'},
+ {name:'Department of Biochemistry',category:'Academic',icon:'⚗',query:'Department of Biochemistry, University of Karachi, Karachi, Pakistan'},
+ {name:'Department of Microbiology',category:'Academic',icon:'⚕',query:'Department of Microbiology, University of Karachi, Karachi, Pakistan'},
+ {name:'Department of Geology',category:'Academic',icon:'◇',query:'Department of Geology, University of Karachi, Karachi, Pakistan'},
+ {name:'Department of Commerce',category:'Academic',icon:'▦',query:'Department of Commerce, University of Karachi, Karachi, Pakistan'},
+ {name:'Karachi University Business School',category:'Academic',icon:'▣',query:'Karachi University Business School, University of Karachi, Karachi, Pakistan'},
+ {name:'Faculty of Pharmacy',category:'Academic',icon:'⚕',query:'Faculty of Pharmacy, University of Karachi, Karachi, Pakistan'},
+ {name:'Dr. Mahmud Husain Library',category:'Facilities',icon:'▤',query:'Dr Mahmud Husain Library, University of Karachi, Karachi, Pakistan',description:'The central library, a landmark building near the centre of campus.'},
+ {name:'LEJ National Science Information Center',category:'Facilities',icon:'⌬',query:'LEJ National Science Information Center, University of Karachi, Karachi, Pakistan'},
+ {name:'University Medical Center',category:'Facilities',icon:'✚',query:'University Medical Center, University of Karachi, Karachi, Pakistan'},
+ {name:'Boys Hostel',category:'Facilities',icon:'⌂',query:'Boys Hostel, University of Karachi, Karachi, Pakistan'},
+ {name:'Aiwan-e-Liaquat Girls Hostel',category:'Facilities',icon:'⌂',query:'Aiwan e Liaquat Girls Hostel, University of Karachi, Karachi, Pakistan'},
+ {name:'University Guest House',category:'Facilities',icon:'⌂',query:'University Guest House, University of Karachi, Karachi, Pakistan'},
+ {name:'Silver Jubilee Gate',category:'Gates',icon:'⇥',query:'Silver Jubilee Gate, University of Karachi, Karachi, Pakistan'},
+ {name:'Staff Town Gate',category:'Gates',icon:'⇥',query:'Staff Town Gate, University of Karachi, Karachi, Pakistan'},
+ {name:'Maskan Gate',category:'Gates',icon:'⇥',query:'Maskan Gate, University of Karachi, Karachi, Pakistan'},
+ {name:'Golden Jubilee Gate',category:'Gates',icon:'⇥',query:'Golden Jubilee Gate, University of Karachi, Karachi, Pakistan'},
+ {name:'Department of Islamic Learning',category:'Academic',icon:'▤',query:'Department of Islamic Learning, University of Karachi, Karachi, Pakistan'},
+ {name:'Department of Mass Communication',category:'Academic',icon:'▣',query:'Department of Mass Communication, University of Karachi, Karachi, Pakistan'},
+ {name:'Department of Public Administration',category:'Academic',icon:'▥',query:'Department of Public Administration, University of Karachi, Karachi, Pakistan'},
+ {name:'H.E.J. Research Institute of Chemistry',category:'Research',icon:'⚗',query:'HEJ Research Institute of Chemistry, University of Karachi, Karachi, Pakistan'},
+ {name:'Dr. A. Q. Khan Institute (KIBGE)',category:'Research',icon:'⌬',query:'KIBGE University of Karachi, Karachi, Pakistan'},
+ {name:'Pakistan Study Centre',category:'Research',icon:'▤',query:'Pakistan Study Centre, University of Karachi, Karachi, Pakistan'}
+];
